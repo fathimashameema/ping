@@ -6,9 +6,11 @@ class CustomElevatedButton extends StatelessWidget {
     super.key,
     required this.title,
     required this.onTap,
+    this.child,
   });
   final String title;
   final void Function() onTap;
+  final Widget? child;
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +29,7 @@ class CustomElevatedButton extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
             ),
           ),
-          child: Text(title, style: TextStyle(fontSize: 18)),
+          child: child ?? Text(title, style: TextStyle(fontSize: 18)),
         ),
       ),
     );
