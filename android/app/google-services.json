@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746087519564",
+    "project_id": "ping-26756",
+    "storage_bucket": "ping-26756.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746087519564:android:79d3b14b8ba76e68722be9",
+        "android_client_info": {
+          "package_name": "com.example.ping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_TOsZGTLusb_5SCL1Kp88O7FJhBITLd0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
