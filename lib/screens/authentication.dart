@@ -4,6 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:ping/providers/simple_providers.dart';
+import 'package:ping/screens/add_profile_screen.dart';
 import 'package:ping/screens/home_screen.dart';
 import 'package:ping/utils/colors.dart';
 import 'package:ping/utils/images.dart';
@@ -36,13 +37,13 @@ class _AuthenticationState extends ConsumerState<Authentication> {
       );
 
       log(userCredentials.user.toString());
-      if (!mounted) {
-        return;
-      }
-      Navigator.of(context).pushAndRemoveUntil(
-        MaterialPageRoute(builder: (ctx) => HomeScreen()),
-        (Route<dynamic> route) => false,
-      );
+      // if (!mounted) {
+      //   return;
+      // }
+      // Navigator.of(context).pushAndRemoveUntil(
+      //   MaterialPageRoute(builder: (ctx) => AddProfileScreen()),
+      //   (Route<dynamic> route) => false,
+      // );
       ref.read(loadingProvider.notifier).state = false;
     } on FirebaseAuthException catch (e) {
       if (e.code == 'email-already-in-use') {
@@ -80,13 +81,13 @@ class _AuthenticationState extends ConsumerState<Authentication> {
       );
 
       log(userCredentials.user.toString());
-      if (!mounted) {
-        return;
-      }
-      Navigator.of(context).pushAndRemoveUntil(
-        MaterialPageRoute(builder: (ctx) => HomeScreen()),
-        (Route<dynamic> route) => false,
-      );
+      // if (!mounted) {
+      //   return;
+      // }
+      // Navigator.of(context).pushAndRemoveUntil(
+      //   MaterialPageRoute(builder: (ctx) => HomeScreen()),
+      //   (Route<dynamic> route) => false,
+      // );
     } on FirebaseAuthException catch (e) {
       log(e.code);
       if (e.code == 'invalid-credential') {

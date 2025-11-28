@@ -16,7 +16,7 @@ class HomeScreen extends ConsumerWidget {
       appBar: AppBar(
         titleSpacing: 30,
         toolbarHeight: height * 0.2,
-        backgroundColor: themeColor,
+        backgroundColor: secondaryTheme,
         title: Row(
           children: [
             Icon(

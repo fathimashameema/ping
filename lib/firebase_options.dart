@@ -51,11 +51,11 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyA_TOsZGTLusb_5SCL1Kp88O7FJhBITLd0',
-    appId: '1:746087519564:android:79d3b14b8ba76e68722be9',
-    messagingSenderId: '746087519564',
-    projectId: 'ping-26756',
-    storageBucket: 'ping-26756.firebasestorage.app',
+    apiKey: 'AIzaSyBx4TnKT7DWC4vcui6SWc_hkB0qIsUPK10',
+    appId: '1:43656331892:android:ed66a31f4e78e3fd6b8721',
+    messagingSenderId: '43656331892',
+    projectId: 'ping-1566c',
+    storageBucket: 'ping-1566c.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
@@ -63,7 +63,7 @@ class DefaultFirebaseOptions {
     appId: '1:746087519564:ios:2d8cb9443ffc5c99722be9',
     messagingSenderId: '746087519564',
     projectId: 'ping-26756',
-    storageBucket: 'ping-26756.firebasestorage.app',
+    storageBucket: 'ping-1566c.appspot.com',
     iosBundleId: 'com.example.ping',
   );
 
